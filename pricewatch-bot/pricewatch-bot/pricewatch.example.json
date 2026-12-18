@@ -1,0 +1,14 @@
+{
+  "provider": "coingecko",
+  "db_path": "pricewatch.db",
+  "interval_seconds": 60,
+  "webhook_url": "",
+  "smtp": {
+    "host": "",
+    "port": 587,
+    "user": "",
+    "sender": "",
+    "recipient": "",
+    "use_tls": true
+  }
+}
